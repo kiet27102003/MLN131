@@ -1,7 +1,6 @@
 import { Route, Routes } from 'react-router-dom'
 import { HomePage } from '../pages/HomePage'
-import { LoginPage } from '../pages/LoginPage'
-import { RegisterPage } from '../pages/RegisterPage'
+import { AuthPage } from '../pages/AuthPage'
 import { DashboardPage } from '../pages/DashboardPage'
 import { ContentPage } from '../pages/ContentPage'
 import { ChatPage } from '../pages/ChatPage'
@@ -21,8 +20,8 @@ export function AppRoutes() {
       <Route path="/timeline" element={<TimelinePage />} />
       <Route path="/key-concepts" element={<KeyConceptsPage />} />
       <Route path="/vietnam-path" element={<VietnamPathPage />} />
-      <Route path="/login" element={<LoginPage />} />
-      <Route path="/register" element={<RegisterPage />} />
+      <Route path="/login" element={<AuthPage />} />
+      <Route path="/register" element={<AuthPage />} />
 
       <Route path="/dashboard" element={<DashboardPage />} />
       <Route path="/content/:slug" element={<ContentPage />} />
