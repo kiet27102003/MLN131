@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom'
 import { Layout } from '../components/layout/Layout'
+import KarlImg from '../assets/Karl.png'
+import EngelsImg from '../assets/Engels.jpg'
 
 export function IntroScientificSocialismPage() {
   return (
@@ -106,11 +108,10 @@ export function IntroScientificSocialismPage() {
           <div className="intro-founders">
             <div className="intro-founder-card">
               <div className="intro-founder-avatar">
-                <div
+                <img
+                  src={KarlImg}
+                  alt="Karl Marx"
                   className="intro-founder-avatar-img"
-                  style={{
-                    background: 'linear-gradient(145deg, #6b7280 0%, #4b5563 100%)',
-                  }}
                 />
               </div>
               <div className="intro-founder-info">
@@ -123,11 +124,10 @@ export function IntroScientificSocialismPage() {
             </div>
             <div className="intro-founder-card">
               <div className="intro-founder-avatar">
-                <div
+                <img
+                  src={EngelsImg}
+                  alt="Friedrich Engels"
                   className="intro-founder-avatar-img"
-                  style={{
-                    background: 'linear-gradient(145deg, #6b7280 0%, #4b5563 100%)',
-                  }}
                 />
               </div>
               <div className="intro-founder-info">
